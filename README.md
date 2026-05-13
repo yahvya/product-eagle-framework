@@ -15,7 +15,7 @@
   and selling a modified version of the framework itself or his documentation - as a competing product - is not
   permitted.
 - 🗓️ **Created at**: 16/03/2023
-- 🌐 **Documentation website link**: [https://yahvya.github.io/personal-eagle-framework-doc/starter-topic.html](https://yahvya.github.io/personal-eagle-framework-doc/starter-topic.html)
+- 🌐 **Documentation website link**: [[https://yahvya.github.io/personal-eagle-framework-doc/starter-topic.html](https://yahvya.github.io/product-eagle-framework-doc/starter-topic.html)
 - 🛠️ **Tools**: Git - PHP - Composer - Writerside (for the documentation)
 
 --- 
